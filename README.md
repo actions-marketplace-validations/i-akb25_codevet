@@ -178,7 +178,7 @@ same as running it yourself).
 **Anurag Kumar Bharti**  
 Software Engineer
 
-- **Portfolio:** [https://ace-akb.vercel.app](https://ace-akb.vercel.app)
+- **Portfolio:** [https://ace-akb.vercel.app](https://ace-akb.vercel.app/)
 - **GitHub:** [https://github.com/i-akb25](https://github.com/i-akb25)
 - **LinkedIn:** [https://linkedin.com/in/anuragkumarbharti](https://linkedin.com/in/anuragkumarbharti)
 - **Email:** anuragbhartiee25@gmail.com
